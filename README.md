@@ -5,7 +5,7 @@
 
 💻 • **Desenvolvedor Full-stack | Desenvolvedor Front-End | Desenvolvedor Web**  
 
-📚 • **4º Semestre | Analise e Desenvolvimento de Sistemas**  
+📚 • **5º Semestre | Analise e Desenvolvimento de Sistemas**  
 
 ---
 
