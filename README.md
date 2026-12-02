@@ -66,18 +66,3 @@
 <br>
 <hr>
 <br>
-
-<h3 align="center" style="font-size: 28px;">DEPLOY</h3>
-<br>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50" height="50" alt="GitHub" title="GitHub"/>
-  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="50" height="50" alt="Vercel" title="Vercel" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/render/FFFFFF" width="50" height="50" alt="Render" title="Render" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/railway/railway-original.svg" width="50" height="50" alt="Railway" title="Railway" />
-</p>
-
-<br>
-<hr>
-<br>
