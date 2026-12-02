@@ -33,6 +33,7 @@
 <hr>
 
 <h3 align="center" style="font-size: 35px;">PROJETOS</h3>
+<br>
 
 <table>
   <tr>
