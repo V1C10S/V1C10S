@@ -6,11 +6,9 @@
 
 <h3 align="center" style="font-size: 35px;">SOBRE</h3>
 <br>
-<p align="center" style="font-size: 16px;"> Sou Victor Hugo, estou graduando em Análise e Desenvolvimento de Sistemas pela Anhembi Morumbi, tenho como foco sistemas web full stack, trabalhando com interfaces, API e bancos de dados</p>
-
+<span align="center" style="font-size: 16px;"> Sou Victor Hugo, estou graduando em Análise e Desenvolvimento de Sistemas pela Anhembi Morumbi, tenho como foco sistemas web full stack, trabalhando com interfaces, API e bancos de dados</span>
 <br>
-
-<p align="center" style="font-size: 16px;"> Complemento minha formação com estudos em computação em nuvem e inteligência artificial e fazendo alguns sites menores</p>
+<span align="center" style="font-size: 16px;"> Complemento minha formação com estudos em computação em nuvem e inteligência artificial e fazendo alguns sites menores</span>
 <br>
 <hr>
 
