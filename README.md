@@ -22,6 +22,7 @@
   <a href="https://github.com/V1C10S">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>&nbsp;&nbsp;
   </a>
+  <br>
   <a href="https://discord.com/users/le_viits">
     <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>&nbsp;&nbsp;
   </a>
